@@ -65,15 +65,6 @@ Me especializo en automatización de procesos, gestión de bases de datos, anál
 
 ---
 
-## 📊 Estadísticas de GitHub
-
-<!-- Reemplaza TU_USUARIO_GITHUB por tu usuario real -->
-
-![Estadísticas de GitHub](https://github-readme-stats.vercel.app/api?username=TU_USUARIO_GITHUB&show_icons=true&locale=es)
-
-![Lenguajes más usados](https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO_GITHUB&layout=compact&locale=es)
-
----
 
 ## 🤝 Contacto
 
